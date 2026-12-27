@@ -1,0 +1,10 @@
+﻿mediscan_env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/
+models/
+*.zip
+*.jpeg
+*.jpg
+*.png
