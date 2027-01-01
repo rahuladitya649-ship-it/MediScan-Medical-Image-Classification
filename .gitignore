@@ -8,3 +8,6 @@ models/
 *.jpeg
 *.jpg
 *.png
+
+checkpoints/
+*.pt
